@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+    gap: 30px;
+    margin: 100px;
+}
+
+.inform{
+    margin-top: 100px;
+}
+
+.cards-new{
+    margin-top: 100px;
+}
